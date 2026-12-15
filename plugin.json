@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "drex",
+  "displayName": "Drex",
+  "version": "0.1.0",
+  "description": "drex_decide: the agent asks Drex, Nace's decision model, a yes/no, pick-one or score question and gets a probability for every option.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use Drex to triage this issue: is it a bug, which label fits, and how urgent is it?",
+    "Ask Drex whether this change is safe to merge now, and how risky it is",
+    "Route this customer email to billing, tech or sales with Drex"
+  ],
+  "author": { "name": "Nace", "url": "https://nace.ai" },
+  "homepage": "https://console.nace.ai/docs/integrations/antigravity",
+  "repository": "https://github.com/nace-ai/drex-antigravity",
+  "license": "Apache-2.0",
+  "keywords": ["drex", "nace", "decision-model", "classification", "triage", "routing"]
+}

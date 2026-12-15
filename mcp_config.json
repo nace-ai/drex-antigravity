@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "decide": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/server.mjs"],
+      "env": { "DREX_API_KEY": "${DREX_API_KEY}" },
+      "variables": [
+        {
+          "name": "DREX_API_KEY",
+          "title": "Drex API key",
+          "description": "Your Nace API key (starts with nace_sk_). Sign in at console.nace.ai and create one under API Keys.",
+          "link": "https://console.nace.ai/go/docs-antigravity"
+        }
+      ]
+    }
+  }
+}
